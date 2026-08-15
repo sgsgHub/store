@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+@plugin "daisyui";
+@plugin "@tailwindcss/typography";
+
+@layer components {
+   .align-element {
+      @apply mx-auto max-w-6xl px-8;
+   }
+}
+
+/* @plugin "daisyui/theme" {
+   name: 'winter';
+   default: true;
+}
+@plugin 'daisyui/theme' {
+   name: 'dracula';
+   prefersdark: true;
+} */
+
+@plugin 'daisyui' {
+   themes:
+      winter --default,
+      dracula --prefersdark;
+}
